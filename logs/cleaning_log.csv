@@ -1,0 +1,22 @@
+step,rows,cols
+1. Loaded raw data,762091,20
+2. Standardised text,762091,20
+3. Removed exact duplicates,752946,20
+4. Removed near-duplicates (used cars),752481,20
+5. Dropped seller_name,752481,19
+6. Removed out-of-scope & invalid rows,749293,19
+7. Zero-mileage placeholders → missing,749293,20
+8. Cleaned fuel_type,749293,20
+9. Parsed engine,749293,27
+"10. Fixed litres regex, EV flags, dropped engine_hp",749293,26
+"11. Fuel refinements (Prime, Sienna/Venza)",749293,26
+12. Parsed transmission,749293,28
+13. Normalised drivetrain,749293,28
+14. Parsed mpg,749293,30
+14. Parsed mpg,749293,30
+15. Mapped colours to base colours,749293,32
+15. Mapped colours to base colours,749293,32
+"16. Final fixes (EV, transmission, drivetrain, colours)",749293,32
+"17. car_age, miles_per_year, base_model",749293,35
+18. Semantic fills & missing flags,749293,40
+19. Dropped raw/parsed source columns,749293,34
