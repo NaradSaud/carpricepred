@@ -1,0 +1,6 @@
+manufacturer,model,mileage,drivetrain,fuel_type,accidents_or_damage,one_owner,personal_use_only,seller_rating,driver_rating,driver_reviews_num,mileage_missing,engine_litres,cylinders,is_turbo,is_electric,is_hybrid,engine_missing,n_speeds,trans_type,mpg_city,mpg_hwy,exterior_color,interior_color,car_age,miles_per_year,base_model,no_reviews,seller_rating_missing,mpg_missing,n_speeds_missing
+BMW,330,27077.0,,,0,1,1,4.7,4.6,26.0,0,,,0,0,0,1,,,,,Red,,3,6769.25,BMW 330,0,0,1,1
+GMC,Sierra 2500 SLE,91998.0,4WD,Diesel,0,1,1,,4.5,8.0,0,6.6,8.0,1,0,0,0,6.0,Automatic,,,Blue,Black,15,5749.875,GMC Sierra,0,1,1,0
+Mercedes-Benz,GLC-Class GLC 300,90202.0,RWD,Gasoline,-1,-1,-1,,4.5,18.0,0,2.0,4.0,1,0,0,0,9.0,Automatic,22.0,28.0,White,Brown,7,11275.25,Mercedes-Benz GLC-Class,0,1,0,0
+Honda,HR-V Sport,47495.0,AWD,Gasoline,1,1,1,4.4,4.6,167.0,0,1.8,4.0,0,0,0,0,,CVT,26.0,31.0,White,Black,4,9499.0,Honda HR-V,0,0,0,1
+Mercedes-Benz,GLA 250 Base 4MATIC,25492.0,,Gasoline,0,1,0,,4.6,34.0,0,,,0,0,0,1,,,,,White,Black,4,5098.4,Mercedes-Benz GLA,0,1,1,1
